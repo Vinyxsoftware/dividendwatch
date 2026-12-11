@@ -9,10 +9,6 @@ ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
 
-minimumReleaseAgeExclude:
-  - effect@3.22.5
-  - '@hono/node-server@2.1.11'
-
 overrides:
   browserslist: ^4.28.7
   mysql2: ^3.23.1
